@@ -5,6 +5,9 @@ import java.util.Stack;
 public class main {
 
     public static void main(String[] args) {
+        String resetcolor = "\u001B[0m";
+        String green = "\u001B[38;2;0;255;0m";
+        String blueviolet = "\u001B[38;2;95;0;255m";
         Scanner input = new Scanner(System.in);
         Arraylist list = new Arraylist();
         Stack<Character> stack = new Stack<>();
@@ -64,7 +67,7 @@ public class main {
             prefix += stack.pop() + " ";
         }
 
-        System.out.println(prefix.trim());
+        System.out.println(blueviolet + "postfix : " + green + prefix.trim() + resetcolor);
         input.close();
     }
 
